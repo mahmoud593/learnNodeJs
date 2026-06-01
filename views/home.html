@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة بسيطة</title>
+    <style>
+        /* إعدادات الخطوط والخلفية الأساسية */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* تصميم المربع الذي يحتوي على المحتوى (Card) */
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        /* تصميم العنوان */
+        h1 {
+            color: #007bff;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        /* تصميم النص العادي */
+        p {
+            line-height: 1.6;
+            color: #555;
+            font-size: 18px;
+        }
+
+        /* تصميم الزر */
+        .btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        /* تأثير عند تمرير الماوس على الزر */
+        .btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>أهلاً بك! 👋</h1>
+        <p>هذه صفحة HTML بسيطة بتصميم حديث وخفيف. يمكنك استخدامها كنقطة بداية لمشروعك وتعديلها كما تشاء.</p>
+        <button class="btn" onclick="alert('مرحباً بك في عالم تطوير الويب!')">اضغط هنا للتجربة</button>
+    </div>
+
+</body>
+</html>
